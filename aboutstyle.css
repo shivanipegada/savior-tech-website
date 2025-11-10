@@ -1,0 +1,1009 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.about-container{
+    margin-top: 80px;
+}
+.about-info{
+    background-color: rgb(54, 54, 244);
+    height: 300px;
+    width: 100%;
+     color: white; 
+     text-align: center;
+     padding-top: 80px;
+}
+
+.about-matter{
+    display: flex;
+    margin: 20px 20px;
+    justify-content: center;
+    gap: 130px;
+    flex-wrap: wrap;
+}
+
+.about-sub-container{
+    margin-top: 60px;
+    max-width: 500px; 
+}
+
+.about-button{
+    height: 40px;
+    width: 150px;
+    background-color: black;
+    color: white;
+    border: none;
+    margin: 10px 5px;
+}
+
+.save-time-effort{
+    text-align: center;
+    padding: 60px 60px;
+
+}
+
+.save-h1{
+    font-weight: 600;
+}
+
+.contact-button{
+    height: 40px;
+    width: 150px;
+    background-color: rgb(52, 52, 235);
+    color: white;
+    border: none;
+    margin: 10px 5px;
+}
+
+
+
+.images{
+    display: flex;
+    gap: 40px;
+    justify-content: center;
+}
+
+.our-team-flex{
+    display: flex;
+    margin-left: 140px;
+    gap: 800px;
+   
+}
+
+.info-paragraph{
+    margin-left: 140px;
+   
+}
+
+
+/* ==================== Responsive Design ==================== */
+
+/* For tablets */
+@media (max-width: 992px) {
+
+  .about-info {
+    height: auto;
+    padding: 40px 20px;
+  }
+
+  .about-matter {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 50px;
+  }
+
+  .about-sub-container {
+    margin-top: 20px;
+    text-align: center;
+  }
+
+  .about-image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+  }
+
+  .save-time-effort {
+    padding: 40px 20px;
+  }
+
+  .our-team-flex {
+    margin-left: 40px;
+    margin-right: 40px;
+    gap: 50px;
+    justify-content: space-between;
+  }
+
+  .info-paragraph {
+    margin-left: 40px;
+    margin-right: 40px;
+    text-align: center;
+  }
+
+  .images {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .about-image-1 img {
+    width: 220px;
+    height: auto;
+  }
+}
+
+/* For mobile devices */
+@media (max-width: 600px) {
+
+  .about-info h1 {
+    font-size: 22px;
+  }
+
+  .about-info p {
+    font-size: 14px;
+  }
+
+  .about-matter {
+    margin: 20px 10px;
+    gap: 30px;
+  }
+
+  .about-sub-container h1 {
+    font-size: 20px;
+  }
+
+  .about-sub-container p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .about-button {
+    width: 120px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .save-h1 {
+    font-size: 20px;
+    line-height: 1.4;
+  }
+
+  .save-time-effort p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .contact-button {
+    width: 120px;
+    height: 35px;
+    font-size: 14px;
+  }
+
+  .our-team-flex {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 0;
+    text-align: center;
+  }
+
+  .info-paragraph {
+    margin: 20px;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  .images {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .about-image-1 img {
+    width: 100%;
+    max-width: 280px;
+    height: auto;
+  }
+
+  .about-image-1 p {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+
+
+/* digital startegy  */
+
+.digital-startegy-info{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 40px 40px;
+    flex-wrap: wrap;
+
+}
+
+.optimize-other-info{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 30px;
+    flex-wrap: wrap;
+}
+
+
+
+/* ==================== Responsive Design ==================== */
+
+/* Tablets */
+@media (max-width: 992px) {
+  .digital-startegy-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+  }
+
+  .digital-startegy-info-1 {
+    max-width: 700px;
+  }
+
+  .digital-startegy-info-1 h1 {
+    font-size: 28px;
+  }
+
+  .digital-startegy-info-1 p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .digital-startegy-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  .optimize-other-info {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+  }
+
+  .optimize,
+  .generate,
+  .grow {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .digital-startegy-info {
+    margin: 15px;
+    gap: 30px;
+  }
+
+  .digital-startegy-info-1 h1 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .digital-startegy-info-1 h5 {
+    font-size: 16px;
+    margin-bottom: 10px;
+  }
+
+  .digital-startegy-info-1 p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .digital-startegy-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .optimize-other-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 10px;
+  }
+
+  .optimize,
+  .generate,
+  .grow {
+    width: 100%;
+    max-width: 300px;
+    padding: 15px;
+    font-size: 14px;
+  }
+
+  .optimize button,
+  .generate button,
+  .grow button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+}
+
+
+/* website design and development  */
+
+
+.website-design-info{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 40px 40px;
+    flex-wrap: wrap;
+
+}
+
+.design-other-info{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 30px;
+    flex-wrap: wrap;
+}
+
+
+/* Tablets */
+@media (max-width: 992px) {
+  .website-design-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+    gap: 40px;
+  }
+
+  .website-design-info-1 {
+    max-width: 700px;
+  }
+
+  .website-design-info-1 h1 {
+    font-size: 28px;
+  }
+
+  .website-design-info-1 h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .website-design-info-1 p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .digital-startegy-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  .design-other-info {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+  }
+
+  .design,
+  .develop,
+  .deliever {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .design button,
+  .develop button,
+  .deliever button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .design p,
+  .develop p,
+  .deliever p {
+    font-size: 14px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .website-design-info {
+    margin: 15px;
+    gap: 30px;
+  }
+
+  .website-design-info-1 h1 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .website-design-info-1 h5 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .website-design-info-1 p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .digital-startegy-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .design-other-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 10px;
+  }
+
+  .design,
+  .develop,
+  .deliever {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .design button,
+  .develop button,
+  .deliever button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .design p,
+  .develop p,
+  .deliever p {
+    font-size: 13px;
+  }
+}
+
+
+/* social media and marketing  */
+
+
+.social-marketing-design-info{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 40px 40px;
+    flex-wrap: wrap;
+
+}
+
+.connect-other-info{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 30px;
+    flex-wrap: wrap;
+}
+
+
+/* Tablets */
+@media (max-width: 992px) {
+  .social-marketing-design-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+    gap: 40px;
+  }
+
+  .social-marketing-info-1 {
+    max-width: 700px;
+  }
+
+  .social-marketing-info-1 h1 {
+    font-size: 28px;
+  }
+
+  .social-marketing-info-1 h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .social-marketing-info-1 p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .social-marketing-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  .connect-other-info {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+  }
+
+  .connect,
+  .Amplify,
+  .convert {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .connect button,
+  .Amplify button,
+  .convert button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .connect p,
+  .Amplify p,
+  .convert p {
+    font-size: 14px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .social-marketing-design-info {
+    margin: 15px;
+    gap: 30px;
+  }
+
+  .social-marketing-info-1 h1 {
+    font-size: 22px;
+    line-height: 1.3;
+  }
+
+  .social-marketing-info-1 h5 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .social-marketing-info-1 p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .social-marketing-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .connect-other-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 10px;
+  }
+
+  .connect,
+  .Amplify,
+  .convert {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .connect button,
+  .Amplify button,
+  .convert button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .connect p,
+  .Amplify p,
+  .convert p {
+    font-size: 13px;
+  }
+}
+
+
+
+
+/* creative startegy web graphic design  */
+
+
+.creative-graphic-design-info{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 40px 40px;
+    flex-wrap: wrap;
+
+}
+
+.Innovative-other-info{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 30px;
+    flex-wrap: wrap;
+}
+
+
+/* Tablets */
+@media (max-width: 992px) {
+  .creative-graphic-design-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+    gap: 40px;
+  }
+
+  .creative-graphic-info-1 {
+    max-width: 700px;
+  }
+
+  .creative-graphic-info-1 h1 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .creative-graphic-info-1 h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .creative-graphic-info-1 p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .creative-graphic-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  .Innovative-other-info {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+  }
+
+  .innovative,
+  .smart,
+  .lasting {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .innovative button,
+  .smart button,
+  .lasting button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .innovative p,
+  .smart p,
+  .lasting p {
+    font-size: 14px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .creative-graphic-design-info {
+    margin: 15px;
+    gap: 30px;
+  }
+
+  .creative-graphic-info-1 h1 {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .creative-graphic-info-1 h5 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .creative-graphic-info-1 p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .creative-graphic-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .Innovative-other-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 10px;
+  }
+
+  .innovative,
+  .smart,
+  .lasting {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .innovative button,
+  .smart button,
+  .lasting button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .innovative p,
+  .smart p,
+  .lasting p {
+    font-size: 13px;
+  }
+}
+
+
+
+
+/* videos and content  */
+
+.videos-content-design-info{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 40px 40px;
+    flex-wrap: wrap;
+
+}
+
+.Engaging-other-info{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 30px;
+    flex-wrap: wrap;
+}
+
+
+/* Tablets */
+@media (max-width: 992px) {
+  .videos-content-design-info {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 20px;
+    gap: 40px;
+  }
+
+  .videos-content-info-1 {
+    max-width: 700px;
+  }
+
+  .videos-content-info-1 h1 {
+    font-size: 28px;
+    line-height: 1.3;
+  }
+
+  .videos-content-info-1 h5 {
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+
+  .videos-content-info-1 p {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  .videos-content-image img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+  }
+
+  .Engaging-other-info {
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 20px;
+  }
+
+  .Engaging,
+  .storytelling,
+  .performance {
+    width: 100%;
+    max-width: 350px;
+    text-align: center;
+    padding: 10px;
+  }
+
+  .Engaging button,
+  .storytelling button,
+  .performance button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .Engaging p,
+  .storytelling p,
+  .performance p {
+    font-size: 14px;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 600px) {
+  .videos-content-design-info {
+    margin: 15px;
+    gap: 30px;
+  }
+
+  .videos-content-info-1 h1 {
+    font-size: 22px;
+    line-height: 1.2;
+  }
+
+  .videos-content-info-1 h5 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .videos-content-info-1 p {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .videos-content-image img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .Engaging-other-info {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    margin: 10px;
+  }
+
+  .Engaging,
+  .storytelling,
+  .performance {
+    width: 100%;
+    max-width: 300px;
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .Engaging button,
+  .storytelling button,
+  .performance button {
+    font-size: 14px;
+    padding: 6px 12px;
+  }
+
+  .Engaging p,
+  .storytelling p,
+  .performance p {
+    font-size: 13px;
+  }
+}
+
+
+/* search engine  */
+
+
+.search-engine-design-info{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 40px 40px;
+    flex-wrap: wrap;
+
+}
+
+.onpage-other-info{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 30px;
+    flex-wrap: wrap;
+}
+
+
+.search-engine-design-info{
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin: 40px 40px;
+    flex-wrap: wrap;
+}
+
+.onpage-other-info{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 30px;
+    flex-wrap: wrap;
+}
+
+/* ✅ Responsive Design */
+@media (max-width: 1024px) {
+  .search-engine-design-info {
+    gap: 30px;
+    margin: 20px;
+    text-align: center;
+  }
+
+  .search-engine-image img {
+    width: 300px;
+    height: auto;
+  }
+
+  .onpage-other-info > div {
+    width: 300px !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .search-engine-design-info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .search-engine-image img {
+    width: 250px;
+    height: auto;
+  }
+
+  .onpage-other-info {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .onpage-other-info > div {
+    width: 90% !important;
+  }
+}
+
+@media (max-width: 480px) {
+  .search-engine-design-info h1 {
+    font-size: 22px;
+  }
+
+  .search-engine-design-info h5 {
+    font-size: 16px;
+  }
+
+  .search-engine-design-info p {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .search-engine-image img {
+    width: 200px;
+    height: auto;
+  }
+
+  .onpage-other-info > div {
+    width: 100% !important;
+    margin: 10px 0;
+  }
+}
